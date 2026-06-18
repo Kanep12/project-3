@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="et">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderWorld</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>WanderWorld</h1>
+        <p class="intro">Liitu maailmaga, klõpsa kaardil liikumiseks ja räägi teiste mängijatega.</p>
+
+        <section class="panel">
+            <input id="username" type="text" maxlength="20" placeholder="Sinu nimi">
+            <button id="joinButton">Liitu mänguga</button>
+            <p id="status">Sisesta nimi ja liitu mänguga.</p>
+        </section>
+
+        <div class="game-scroll">
+            <div id="game"></div>
+        </div>
+
+        <section class="panel talk-panel">
+            <input id="message" type="text" maxlength="200" placeholder="Kirjuta sõnum">
+            <button id="talkButton">Saada</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
